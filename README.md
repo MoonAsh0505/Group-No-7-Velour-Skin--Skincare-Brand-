@@ -5,4 +5,4 @@ Imaan Fatima (F26BSCS048)
 Muzna Ali  (F26BSCS021)
 Eshaal Amir (F26BSCS031)
 Qurat-ul-ain (F26BSCS043)
-https://github.com/Piplup0505/Group-No-2-Velour-Skin--Skincare-Brand-/settings/pages
+
