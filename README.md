@@ -1,4 +1,4 @@
-# Group-No-2-Velour-Skin--Skincare-Brand-
+# Group-No-7-Velour-Skin--Skincare-Brand-
 A complete e-commerce website for VELOUR SKIN - Natural Skincare products with Home, Products, About and Contact pages, built with HTML &amp; CSS.
 <br>Mahnoor Ashraf (F26BSCS014)
 <br>Imaan Fatima (F26BSCS048)
